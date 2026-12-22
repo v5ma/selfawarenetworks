@@ -16,3 +16,7 @@ Edition v7.1 Totals (2026-11-23):
 - Blue Team Defense Pass Elevations: 1,596 across 14 structural abstraction bridges (0 downgrades)
 - Canonical Lens 4 Longitudinal Audits: 389 (100% active coverage)
 - Dated Priority Index Records (2026 back to July 16, 2010): 3,788 (4 Q34 attributions corrected + 2 Chalmers 2017-06-07 additions + 2009 archival audit verified)
+
+## Worked evidence card
+
+- [MIL-PUB-MASK-2023: What does an inhibited location do?](evidence/MIL-PUB-MASK-2023.md). Prior research, Blumberg’s dated addition, the later overlap, and an edition-specific citation check. The card documents a partial match without changing the encyclopedia’s totals.
